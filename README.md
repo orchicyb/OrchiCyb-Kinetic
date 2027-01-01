@@ -26,6 +26,7 @@ The underlying recording was computed using MuJoCo. It contains positions, veloc
 
 <img width="1392" height="779" alt="Zrzut ekranu 2027-01-1 o 16 24 15" src="https://github.com/user-attachments/assets/7fc0d2b3-bbf4-4c61-b3b4-45464dbeae93" />
 
+<img width="431" height="660" alt="Zrzut ekranu 2027-01-1 o 16 30 23" src="https://github.com/user-attachments/assets/263ea2a6-4f1f-44c1-88cd-f24399692bec" />
 
 | Recording parameter | Displayed value |
 |---|---:|
@@ -40,6 +41,9 @@ The command and position traces remain distinct. The interface provides replay c
 ## Example observation
 
 The captured Joint 2 channel displays a run RMSE of 0.0077 rad. This is a result for the displayed simulation recording and not an independent hardware accuracy benchmark.
+
+<img width="1259" height="706" alt="Zrzut ekranu 2027-01-1 o 16 31 48" src="https://github.com/user-attachments/assets/04e88e93-9f4c-4198-b187-13deb84d7681" />
+
 
 ## Try it
 
